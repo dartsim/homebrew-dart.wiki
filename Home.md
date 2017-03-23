@@ -1,7 +1,7 @@
 # Where are the bottles?
 The Homebrew bottles for this repo are hosted at https://bintray.com/dartsim/dart.
 
-# How can I build the bottle?
+# How can I build a bottle?
 ```shell
 # e.g., dartsim6
 $ brew install --build-bottle dartsim6
