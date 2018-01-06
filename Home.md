@@ -33,4 +33,6 @@ curl -T <FILE.EXT> -u<YOUR_BINTRAY_ID>:<API_KEY> https://api.bintray.com/content
 curl -T dartsim6-6.ar.gz -ujslee02:<API_KEY> https://api.bintray.com/content/dartsim/dart/dartsim6/6.1.2/dartsim6-6.1.2.sierra.bottle.1.tar.gz
 ```
 
-You can find your <API_KEY> at the profile page of Bintray.
+You can find your <API_KEY> on the profile page of Bintray.
+
+Once the file was uploaded successfully, then you should clink publish button at the Bintary project page (e.g., https://bintray.com/dartsim/dart/dartsim6).
