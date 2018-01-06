@@ -30,7 +30,7 @@ Once you become the member, you could upload the bottle as
 curl -T <FILE.EXT> -u<YOUR_BINTRAY_ID>:<API_KEY> https://api.bintray.com/content/dartsim/dart/<YOUR_COOL_PACKAGE_NAME>/<VERSION_NAME>/<FILE_TARGET_PATH>
 
 # e.g., 
-curl -T dartsim6-6.ar.gz -ujslee02:0123456789abcdefghijklmnopqrstuvwxyz0123 https://api.bintray.com/content/dartsim/dart/dartsim6/6.1.2/dartsim6-6.1.2.sierra.bottle.1.tar.gz
+curl -T dartsim6-6.ar.gz -ujslee02:<API_KEY> https://api.bintray.com/content/dartsim/dart/dartsim6/6.1.2/dartsim6-6.1.2.sierra.bottle.1.tar.gz
 ```
 
 You can find your <API_KEY> at the profile page of Bintray.
